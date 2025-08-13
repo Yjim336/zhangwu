@@ -1,0 +1,8 @@
+/* Mobile wide improvements */
+@media (max-width: 820px){
+  body{ font-size:17px; }
+  th,td{ padding:12px 10px; }
+  .btn{ padding:12px 16px; border-radius:12px; font-size:16px; }
+  .input, select.input{ font-size:16px; height:44px; }
+  table{ min-width:780px; }
+}
